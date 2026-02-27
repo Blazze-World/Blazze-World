@@ -49,7 +49,7 @@ Simulated secure Linux server deployment for a small hospital including:
 
 ## 🌍 Career Goal
 
-I’m focused on mastering the skills needed to secure complex environments and automate them to make processes efficient.
+I’m focused on learning the skills needed to secure complex environments and automate them to make processes efficient.
 ---
 
 ## 📫 Connect With Me
